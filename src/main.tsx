@@ -53,7 +53,7 @@ createRoot(container).render(
 );
 
 // Change name for index.ts
-// Change to react tsx from .html file, react hook form. Use react tanstack form
+// Change to react tsx from .html file. Use react tanstack form
 // add helpers or util file
 // Restructure file 
 
